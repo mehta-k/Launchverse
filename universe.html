@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the LaunchVerse interactive entertainment universe.">
+
+    <title>Universe Explorer | LaunchVerse</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body class="universe-page">
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <span class="logo-icon">L</span>
+            <span>LAUNCH<span class="logo-accent">VERSE</span></span>
+        </a>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="movies.html">Movies</a>
+            <a href="games.html">Games</a>
+            <a href="technology.html">Technology</a>
+        </div>
+
+        <a href="#galaxy" class="nav-button">Explore Universe</a>
+    </nav>
+
+    <main>
+
+        <section class="universe-hero">
+            <div class="universe-stars"></div>
+
+            <div class="universe-intro">
+                <span class="universe-tag">✦ YOUR GATEWAY TO INFINITE WORLDS</span>
+
+                <h1>
+                    ENTER THE
+                    <span class="gradient-text">MULTIVERSE</span>
+                </h1>
+
+                <p>
+                    One universe. Infinite stories.
+                    Explore movies, gaming, technology
+                    and extraordinary worlds.
+                </p>
+
+                <a href="#galaxy" class="primary-button">
+                    Explore the Galaxy ↓
+                </a>
+            </div>
+        </section>
+
+        <section class="galaxy-section" id="galaxy">
+
+            <div class="section-heading">
+                <span class="universe-tag">THE MULTIVERSE AWAITS</span>
+                <h2>Choose Your Universe</h2>
+                <p>Every world holds a different experience. Choose a planet to begin.</p>
+            </div>
+
+            <div class="galaxy-map">
+
+                <div class="galaxy-core">
+                    <span>LV</span>
+                    <small>LAUNCHVERSE</small>
+                </div>
+
+                <button class="planet planet-movies"
+                    data-world="movies"
+                    type="button">
+                    <span class="planet-symbol">🎬</span>
+                    <span class="planet-name">MOVIE WORLD</span>
+                    <span class="planet-subtitle">Cinematic Universe</span>
+                </button>
+
+                <button class="planet planet-games"
+                    data-world="games"
+                    type="button">
+                    <span class="planet-symbol">🎮</span>
+                    <span class="planet-name">GAME WORLD</span>
+                    <span class="planet-subtitle">Gaming Universe</span>
+                </button>
+
+                <button class="planet planet-tech"
+                    data-world="technology"
+                    type="button">
+                    <span class="planet-symbol">🚀</span>
+                    <span class="planet-name">TECH WORLD</span>
+                    <span class="planet-subtitle">Future Universe</span>
+                </button>
+
+                <button class="planet planet-series"
+                    data-world="series"
+                    type="button">
+                    <span class="planet-symbol">📺</span>
+                    <span class="planet-name">SERIES WORLD</span>
+                    <span class="planet-subtitle">Story Universe</span>
+                </button>
+
+            </div>
+
+            <div class="world-panel" id="world-panel" hidden>
+                <button class="world-close" id="world-close"
+                    type="button" aria-label="Close world details">×</button>
+
+                <span class="universe-tag" id="world-category">
+                    DISCOVER YOUR WORLD
+                </span>
+
+                <h2 id="world-title">Welcome</h2>
+
+                <p id="world-description">
+                    Select a world to explore.
+                </p>
+
+                <a href="#" id="world-link" class="primary-button">
+                    Enter This World →
+                </a>
+            </div>
+
+        </section>
+
+        <section class="universe-bottom">
+            <span class="universe-tag">YOUR JOURNEY STARTS HERE</span>
+            <h2>Infinite Worlds. Endless Discoveries.</h2>
+            <p>Explore beyond the ordinary with LaunchVerse.</p>
+
+            <a href="index.html" class="secondary-button">
+                ← Return Home
+            </a>
+        </section>
+
+    </main>
+
+    <footer>
+        <h2>LAUNCHVERSE</h2>
+        <p>ONE UNIVERSE. INFINITE STORIES.</p>
+        <p>© <span id="year"></span> LaunchVerse. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

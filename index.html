@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover upcoming movies, games and entertainment events with LaunchVerse.">
+
+    <title>LaunchVerse | Explore What's Coming</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">L</span>
+            <span>LAUNCH<span class="logo-accent">VERSE</span></span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#categories">Categories</a>
+            <a href="#events">Countdowns</a>
+            <a href="#about">About</a>
+        </div>
+
+        <a href="#events" class="nav-button">Explore Now</a>
+    </nav>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="tag">THE NEXT BIG MOMENT STARTS HERE</div>
+
+                <h1>
+                    THE WAIT<br>
+                    IS ALMOST <span class="gradient-text">OVER.</span>
+                </h1>
+
+                <p>
+                    Discover upcoming movies, games and entertainment events.
+                    Your next big experience is just a countdown away.
+                </p>
+
+                <a href="#events" class="primary-button">
+                    Explore Launches →
+                </a>
+
+                <a href="#categories" class="secondary-button">
+                    Discover More
+                </a>
+            </div>
+
+            <div class="featured-card">
+                <div class="featured-label">FEATURED EVENT</div>
+
+                <div class="poster">
+                    <div class="poster-icon">✦</div>
+                    <h2>THE<br>UNKNOWN</h2>
+                    <p>A NEW ERA BEGINS</p>
+                </div>
+
+                <div class="featured-bottom">
+                    <small>COMING SOON</small>
+                    <h3>Something Big Is Coming</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="categories">
+            <div class="section-heading">
+                <h2>Explore Categories</h2>
+                <p>Discover what's coming next in your favourite world.</p>
+            </div>
+
+            <div class="category-grid">
+                <div class="category">
+                    <div class="category-icon">🎬</div>
+                    <h3>Movies & Series</h3>
+                    <p>Stay updated with upcoming movies and series releases.</p>
+                </div>
+
+                <div class="category">
+                    <div class="category-icon">🎮</div>
+                    <h3>Games & Gaming</h3>
+                    <p>Never miss an upcoming game launch or gaming event.</p>
+                </div>
+
+                <div class="category">
+                    <div class="category-icon">🚀</div>
+                    <h3>Technology</h3>
+                    <p>Discover upcoming technology events and launches.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section events" id="events">
+            <div class="section-heading">
+                <h2>Upcoming Launches</h2>
+                <p>The excitement starts before the actual launch.</p>
+            </div>
+
+            <div class="event-grid">
+
+                <article class="event-card">
+                    <div class="event-poster movie-poster">
+                        <h3>THE NEXT CHAPTER</h3>
+                    </div>
+
+                    <div class="event-info">
+                        <h3>Movie Premiere</h3>
+                        <p>Demo movie countdown event.</p>
+
+                        <div class="countdown"
+                             data-date="2027-01-01T00:00:00+05:30">
+                            <div class="time-box">
+                                <strong class="days">00</strong>
+                                <span>DAYS</span>
+                            </div>
+                            <div class="time-box">
+                                <strong class="hours">00</strong>
+                                <span>HOURS</span>
+                            </div>
+                            <div class="time-box">
+                                <strong class="minutes">00</strong>
+                                <span>MINS</span>
+                            </div>
+                            <div class="time-box">
+                                <strong class="seconds">00</strong>
+                                <span>SECS</span>
+                            </div>
+                        </div>
+
+                        <button class="share-button" type="button">
+                            Share Event ↗
+                        </button>
+                    </div>
+                </article>
+
+                <article class="event-card">
+                    <div class="event-poster game-poster">
+                        <h3>THE NEXT LEVEL</h3>
+                    </div>
+
+                    <div class="event-info">
+                        <h3>Gaming Launch</h3>
+                        <p>Demo gaming countdown event.</p>
+
+                        <div class="countdown"
+                             data-date="2027-01-10T00:00:00+05:30">
+                            <div class="time-box">
+                                <strong class="days">00</strong>
+                                <span>DAYS</span>
+                            </div>
+                            <div class="time-box">
+                                <strong class="hours">00</strong>
+                                <span>HOURS</span>
+                            </div>
+                            <div class="time-box">
+                                <strong class="minutes">00</strong>
+                                <span>MINS</span>
+                            </div>
+                            <div class="time-box">
+                                <strong class="seconds">00</strong>
+                                <span>SECS</span>
+                            </div>
+                        </div>
+
+                        <button class="share-button" type="button">
+                            Share Event ↗
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <h2>About LaunchVerse</h2>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    LaunchVerse brings upcoming entertainment, gaming
+                    and technology launches together in one place.
+                    Explore events, follow countdowns and share the
+                    excitement with your friends.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <h2>LAUNCHVERSE</h2>
+        <p>EXPLORE WHAT'S COMING.</p>
+        <p>© <span id="year"></span> LaunchVerse. All rights reserved.</p>
+        <p>Demo countdown events. Not official event announcements.</p>
+    </footer>
+
+</body>
+</html>
